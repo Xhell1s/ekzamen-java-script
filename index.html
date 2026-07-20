@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ma'lumotlar kartasi</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <div class="card">
+        <h1>Ваши данные</h1>
+
+        <div class="info">
+            <p><strong>Имя:</strong> <span id="name"></span></p>
+            <p><strong>Фамилия:</strong> <span id="surname"></span></p>
+            <p><strong>Возраст:</strong> <span id="age"></span></p>
+            <p><strong>ID карта:</strong> <span id="idcard"></span></p>
+        </div>
+
+        <div class="countries">
+            <h3>Выберите страну:</h3>
+            <div class="country-list">
+                <button data-flag="https://flagcdn.com/w320/uz.png">Узбекистан</button>
+                <button data-flag="https://flagcdn.com/w320/ru.png">Россия</button>
+                <button data-flag="https://flagcdn.com/w320/kz.png">Казахстан</button>
+                <button data-flag="https://flagcdn.com/w320/kg.png">Кыргызстан</button>
+            </div>
+        </div>
+
+        <div class="flag-container">
+            <img id="flag" src="" alt="Bayroq" />
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
